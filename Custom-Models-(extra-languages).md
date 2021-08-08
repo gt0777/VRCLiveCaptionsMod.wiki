@@ -14,7 +14,7 @@ The Models directory `C:\Program Files (x86)\Steam\steamapps\common\VRChat\Model
 
 [You can also download additional languages or different models from here](https://alphacephei.com/vosk/models). It's recommended to use the small/lightweight models due to the high number of people and latency requirements.
 
-If your language isn't available, sadly there are not many options. Your only option is to train your own model using the instructions provided in the URL, but this is a very technical task. If you're truly interested and have the necessary hardware, you may want to discuss with others in the [#custom-models channel of the Discord server](https://discord.gg/FDGKxVFFB3).
+If your language isn't available, sadly there are not many options. Your only option is to train your own model using the instructions provided in the URL, but this is a very technical task. If you're truly interested and have the necessary hardware, you may want to discuss with others in the [#training-custom-models channel of the Discord server](https://discord.gg/FDGKxVFFB3).
 
 
 # Installing a downloaded model
