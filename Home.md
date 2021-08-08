@@ -29,9 +29,11 @@ Sadly, it can often mistake words that sound similar (for example, "text to spee
 
 ## Other English models
 
-See the list of models [here](https://alphacephei.com/vosk/models).
+See the list of models [here](https://alphacephei.com/vosk/models). 
 
-Over my testing, I found that the [daanzu 129M model](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905-lgraph.zip) can be more accurate with more complicated words. [Find instructions on how to install models here](https://github.com/gt0777/VRCLiveCaptionsMod/wiki/Custom-Models-\(extra-languages\)). You may want to avoid using the Range option with this one as it's more heavy than english-light and it may eat all of your RAM.
+[Find instructions on how to install models here](https://github.com/gt0777/VRCLiveCaptionsMod/wiki/Custom-Models-\(extra-languages\)). 
+
+Over my testing, I found that the [daanzu 129M model](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905-lgraph.zip) can be more accurate with more complicated words. You may want to avoid using the Range option with this one as it's more heavy than english-light and it may eat all of your RAM.
 
 There also exists a 580M heavy English model. This model is very heavy though and you'll probably be unable to have more than two or three people active at a time. Over my very limited testing, I noticed a large increase in latency and memory use, but little change in accuracy.
 
